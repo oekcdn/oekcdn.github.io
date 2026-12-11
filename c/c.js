@@ -1,1 +1,1 @@
-document.write(`<img src="https://cdn.jsdelivr.net/gh/oekcdn/oekcdn.github.io/public/media/images/c.jpg">`);
+document.open();document.write('<style>html,body{margin:0;width:100%;height:100%;overflow:hidden}img{width:100%;height:100%;object-fit:contain}</style><img src="https://cdn.jsdelivr.net/gh/oekcdn/oekcdn.github.io/public/media/images/c.jpg">');document.close();
